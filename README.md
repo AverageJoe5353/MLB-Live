@@ -9,11 +9,6 @@ or sponsored by Major League Baseball.
 ## Welcome
 Welcome to MLB-Live TUI!
 
-This program originally started as a personal project so I could 'watch' games from the terminal, but I thought it was cool so I thought I'd make it public. 
-I am a computational physicist, not a software developer, so please excuse any blatant software design mistakes. Also, expect some very unhelpful commit messages... 
-
-As this is a side project that I made for myself, it will probably only be updated when I have time and/or when I have a feature idea that I want for myself. If there are changes you'd like to see added quickly, open a pull request and I'll probably be much faster on that front. 
-
 
 ## Features
 
